@@ -8,7 +8,7 @@ from chain import RAGAssistant
 
 # Page configuration
 st.set_page_config(
-    page_title="RAGCraft AI - Document Assistant",
+    page_title="Viswa's RAG_AI - DocAssistant",
     page_icon="🤖",
     layout="wide",
     initial_sidebar_state="expanded",
