@@ -8,7 +8,7 @@ from chain import RAGAssistant
 
 # Page configuration
 st.set_page_config(
-    page_title="Viswa_DocAssistant",
+    page_title="ViswaDocAssist",
     page_icon="🤖",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -90,7 +90,7 @@ def index_files(file_paths, display_names, api_key, chunk_size, chunk_overlap, l
 
 # Sidebar: Configuration & Document Ingestion
 with st.sidebar:
-    st.markdown("## ⚙️ Viswa_DocAssist")
+    st.markdown("## ⚙️ ViswaDocAssist")
     st.caption("Configure your RAG pipeline & knowledge base")
 
     with st.expander("🔑 API & Model Settings", expanded=True):
@@ -101,7 +101,7 @@ with st.sidebar:
             help="Loaded from .env by default. Override here if needed.",
         )
         llm_model = st.text_input("LLM Model", value=config.LLM_MODEL)
-        embed_model = st.text_input("Embedding Model", value=config.EMBEDDING_MODEL)
+        embed_model = st.texgt_input("Embedding Model", value=config.EMBEDDING_MODEL)
 
     with st.expander("🧩 Chunking & Retrieval", expanded=False):
         chunk_size = st.slider("Chunk Size", min_value=200, max_value=3000, value=config.CHUNK_SIZE, step=100)
@@ -191,8 +191,8 @@ with st.sidebar:
         st.rerun()
 
 
-# Main Workspace
-st.markdown('<div class="main-header">Viswa-RAG_AI - DocAssistant</div>', unsafe_allow_html=True)
+# Main Workspace]
+st.markdown('<div class="main-header">ViswaDocAssist</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="sub-header">Ask grounded questions against your indexed PDF documents with source citations.</div>',
     unsafe_allow_html=True,
