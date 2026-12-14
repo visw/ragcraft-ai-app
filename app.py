@@ -90,7 +90,7 @@ def index_files(file_paths, display_names, api_key, chunk_size, chunk_overlap, l
 
 # Sidebar: Configuration & Document Ingestion
 with st.sidebar:
-    st.markdown("## ⚙️ RAGCraft AI Studio")
+    st.markdown("## ⚙️ Viswa's DocAssist")
     st.caption("Configure your RAG pipeline & knowledge base")
 
     with st.expander("🔑 API & Model Settings", expanded=True):
@@ -192,7 +192,7 @@ with st.sidebar:
 
 
 # Main Workspace
-st.markdown('<div class="main-header">RAGCraft AI — Document Q&A</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-header">Viswa's RAG_AI - DocAssistant</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="sub-header">Ask grounded questions against your indexed PDF documents with source citations.</div>',
     unsafe_allow_html=True,
