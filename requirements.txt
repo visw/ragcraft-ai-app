@@ -1,0 +1,6 @@
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+python-dotenv
+streamlit
